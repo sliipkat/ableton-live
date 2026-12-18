@@ -6,9 +6,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/template/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/template?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/issues"><img src="https://img.shields.io/github/issues/catppuccin/template?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/template?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/sliipkat/ableton-live/stargazers"><img src="https://img.shields.io/github/stars/sliipkat/ableton-live?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/sliipkat/ableton-live/issues"><img src="https://img.shields.io/github/issues/sliipkat/ableton-live?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/sliipkat/ableton-live/contributors"><img src="https://img.shields.io/github/contributors/sliipkat/ableton-live?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -46,6 +46,14 @@
 3. Open Ableton Live and go to:
 	**Options** > **Settings** > **Themes & Colors**
 4. Select the desired flavor from the **Theme** dropdown.
+
+## Development
+
+The `.ask` files in [`themes`](./themes) are generated with [Whiskers](https://github.com/catppuccin/whiskers) from [`ableton-live.ask.tera`](./ableton-live.ask.tera). Edit the template, not the generated files:
+
+```console
+whiskers ableton-live.ask.tera
+```
 
 ## Additional Info
 
